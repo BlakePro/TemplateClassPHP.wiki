@@ -1,1 +1,1 @@
-Welcome to the LibraryTemplatePHP wiki!
+Welcome to the Library
