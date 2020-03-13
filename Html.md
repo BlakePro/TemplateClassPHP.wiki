@@ -1,4 +1,4 @@
-Welcome to the LibraryTemplatePHP wiki!
+Html
 
 $html->tag($name, $html, $attr = [], $close_tag = TRUE)
 
