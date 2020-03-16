@@ -5,7 +5,7 @@ $html = new blakepro\Template\Html();
 
 ### Tags
 
- `$html->tag($name, $html, $attr = [], $close_tag = TRUE);`
+`$html->tag($name, $html, $attr = [], $close_tag = TRUE);`
 
 ##### Example:
 
@@ -19,7 +19,7 @@ $html = new blakepro\Template\Html();
 
 ### Row
 
- `$html->row($array);`
+`$html->row($array);`
 
 ##### Example:
 
@@ -33,7 +33,7 @@ $html = new blakepro\Template\Html();
 
 ### Meta
 
- `$html->meta($url, $time = 0);`
+`$html->meta($url, $time = 0);`
 
 ##### Example:
 
@@ -47,7 +47,7 @@ $html = new blakepro\Template\Html();
 
 ### Icon
 
- `$html->icon($name, $prefix = 'fas fa-';`
+`$html->icon($name, $prefix = 'fas fa-';`
 
 ##### Example:
 
@@ -202,11 +202,11 @@ $html = new blakepro\Template\Html();
 
 ### Bold
 
-` $html->b($html, $attr = []);`
+`$html->b($html, $attr = []);`
 
 ##### Example:
 
-` $html->b($html, $attr = []);`
+`$html->b($html, $attr = []);`
 
 ##### Return:
 
