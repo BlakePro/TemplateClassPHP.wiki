@@ -183,3 +183,116 @@ $html = new blakepro\Template\Html();
 ##### Return:
 
 `<html></html>`
+
+***
+
+### Heading
+
+`$html->h($number, $html, $attr = []);`
+
+##### Example:
+
+`$html->h($number, $html, $attr = []);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Bold
+
+` $html->b($html, $attr = []);`
+
+##### Example:
+
+` $html->b($html, $attr = []);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Label
+
+`$html->label($html, $attr = []);`
+
+##### Example:
+
+`$html->label($html, $attr = []);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Table
+
+`$html->table($table);`
+
+##### Example:
+
+`$html->table($table);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Alert
+
+`$html->alert($title, $text, $type);`
+
+##### Example:
+
+`$html->alert($title, $text, $type);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Pre
+
+`$html->pre($array;`
+
+##### Example:
+
+`$html->pre($array;`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Html
+
+`$html->html($html, $echo = TRUE);`
+
+##### Example:
+
+`$html->html($html, $echo = TRUE);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Template
+
+`$html->template($url_json, $attr = []);`
+
+##### Example:
+
+`$html->template($url_json, $attr = []);`
+
+##### Return:
+
+`<html></html>`
+
