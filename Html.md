@@ -43,6 +43,37 @@ $html = new blakepro\Template\Html();
 
 `<html></html>`
 
+***
+
+### Icon
+
+ `$html->icon($name, $prefix = 'fas fa-';`
+
+##### Example:
+
+`$html->icon($name, $prefix = 'fas fa-';`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Input
+
+`$html->input($attr = [], $label = '');`
+
+##### Example:
+
+`$html->input($attr = [], $label = '');`
+
+##### Return:
+
+`<html></html>`
+
+
+
+
 
 ---------------------------
 
