@@ -23,7 +23,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->row($array);`
+`$html->row([]);`
 
 ##### Return:
 
@@ -37,7 +37,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->meta($url, $time = 0);`
+`$html->meta($url, 5);`
 
 ##### Return:
 
@@ -45,13 +45,13 @@ $html = new blakepro\Template\Html();
 
 ***
 
-### Icon
+### Icon (FontAwesome default prefix)
 
-`$html->icon($name, $prefix = 'fas fa-';`
+`$html->icon($name, $prefix = 'fas fa-');`
 
 ##### Example:
 
-`$html->icon($name, $prefix = 'fas fa-';`
+`$html->icon($name);`
 
 ##### Return:
 
@@ -65,7 +65,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->input($attr = [], $label = '');`
+`$html->input([], '');`
 
 ##### Return:
 
@@ -79,7 +79,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->button($title, $attr = []);`
+`$html->button($title, []);`
 
 ##### Return:
 
@@ -93,7 +93,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->textarea($html, $attr = []);`
+`$html->textarea($html, []);`
 
 ##### Return:
 
@@ -107,7 +107,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->p($html, $attr = []);`
+`$html->p($html, []);`
 
 ##### Return:
 
@@ -122,7 +122,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->div($html, $attr = []);`
+`$html->div($html, []);`
 
 ##### Return:
 
@@ -136,7 +136,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->img($attr = []);`
+`$html->img([]);`
 
 ##### Return:
 
@@ -150,7 +150,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->script($script, $attr = []);`
+`$html->script($script, []);`
 
 ##### Return:
 
@@ -164,7 +164,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->br($no = 0);`
+`$html->br(2);`
 
 ##### Return:
 
@@ -178,7 +178,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->hr($no = 0);`
+`$html->hr(2);`
 
 ##### Return:
 
@@ -192,7 +192,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->h($number, $html, $attr = []);`
+`$html->h($number, $html, []);`
 
 ##### Return:
 
@@ -206,7 +206,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->b($html, $attr = []);`
+`$html->b($html, []);`
 
 ##### Return:
 
@@ -220,7 +220,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->label($html, $attr = []);`
+`$html->label($html, []);`
 
 ##### Return:
 
@@ -258,11 +258,11 @@ $html = new blakepro\Template\Html();
 
 ### Pre
 
-`$html->pre($array;`
+`$html->pre($array);`
 
 ##### Example:
 
-`$html->pre($array;`
+`$html->pre($array);`
 
 ##### Return:
 
@@ -276,7 +276,7 @@ $html = new blakepro\Template\Html();
 
 ##### Example:
 
-`$html->html($html, $echo = TRUE);`
+`$html->html($html);`
 
 ##### Return:
 
