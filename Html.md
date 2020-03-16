@@ -71,49 +71,115 @@ $html = new blakepro\Template\Html();
 
 `<html></html>`
 
+***
+
+### Button
+
+`$html->button($title, $attr = []);`
+
+##### Example:
+
+`$html->button($title, $attr = []);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Textarea
+
+`$html->textarea($html, $attr = []);`
+
+##### Example:
+
+`$html->textarea($html, $attr = []);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Paragraph
+
+`$html->p($html, $attr = []);`
+
+##### Example:
+
+`$html->p($html, $attr = []);`
+
+##### Return:
+
+`<html></html>`
 
 
+***
 
+### Div
 
----------------------------
+`$html->div($html, $attr = []);`
 
+##### Example:
 
-* $html->meta($url, $time = 0)
+`$html->div($html, $attr = []);`
 
-* $html->icon($name, $prefix = 'fas fa-')
+##### Return:
 
-* $html->input($attr = [], $label = '')
+`<html></html>`
 
-* $html->button($title, $attr = [])
+***
 
-* $html->textarea($html, $attr = [])
+### Image
 
-* $html->p($html, $attr = [])
+`$html->img($attr = []);`
 
-* $html->div($html, $attr = [])
+##### Example:
 
-* $html->img($attr = [])
+`$html->img($attr = []);`
 
-* $html->script($script, $attr = [])
+##### Return:
 
-* $html->br($no = '')
+`<html></html>`
 
-* $html->hr($no = '')
+***
 
-* $html->h($number, $html, $attr = [])
+### Script
 
-* $html->b($html, $attr = [])
+`$html->script($script, $attr = []);`
 
-* $html->label($html, $attr = [])
+##### Example:
 
-* $html->table($table)
+`$html->script($script, $attr = []);`
 
-* $html->alert($title, $text, $type)
+##### Return:
 
-* $html->pre($array)
+`<html></html>`
 
-* $html->print_pre($array)
+***
 
-* $html->html($html, $echo = TRUE)
+### Br
 
-* $html->template($url_json, $attr = [])
+`$html->br($no = 0);`
+
+##### Example:
+
+`$html->br($no = 0);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Hr
+
+`$html->hr($no = 0);`
+
+##### Example:
+
+`$html->hr($no = 0);`
+
+##### Return:
+
+`<html></html>`
