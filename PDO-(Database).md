@@ -31,7 +31,7 @@ $html = new blakepro\Template\Html();
 
 ***
 
-### Sql
+### Query
 
 `$pdo->query($args);`
 
