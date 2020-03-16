@@ -1,17 +1,119 @@
-Database
+### Database
+$html = new blakepro\Template\Html();
 
-$pdo->db()
+***
 
-$pdo->sql($sql, $params = [], $fetch = TRUE, $return_id = FALSE, $exec_simple = FALSE)
+### Database
 
-$pdo->query($args)
+`$pdo->db()`
 
-$pdo->fetch($array)
+##### Example:
 
-$pdo->criteria()
+`$pdo->db();`
 
-$pdo->message($array)
+##### Return:
 
-$pdo->where($string, $delimiter = ',')
+`<html></html>`
 
-$pdo->description($table = [], $db = '')
+***
+
+### Sql
+
+`$pdo->sql($sql, $params = [], $fetch = TRUE, $return_id = FALSE, $exec_simple = FALSE);`
+
+##### Example:
+
+`$pdo->sql($sql, $params = [], $fetch = TRUE, $return_id = FALSE, $exec_simple = FALSE);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Sql
+
+`$pdo->query($args);`
+
+##### Example:
+
+`$pdo->query($args);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Fetch
+
+`$pdo->fetch($array);`
+
+##### Example:
+
+`$pdo->fetch($array);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Where
+
+`$pdo->where($string, $delimiter = ',');`
+
+##### Example:
+
+`$pdo->where($string, $delimiter = ',');`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Description
+
+`$pdo->description($table = [], $db = '');`
+
+##### Example:
+
+`$pdo->description($table = [], $db = '');`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Message
+
+`$pdo->message($array);`
+
+##### Example:
+
+`$pdo->message($array);`
+
+##### Return:
+
+`<html></html>`
+
+***
+
+### Criteria
+
+`$pdo->criteria();`
+
+##### Example:
+
+`$pdo->criteria();`
+
+##### Return:
+
+`<html></html>`
+
+
+
+
+
