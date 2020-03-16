@@ -3,7 +3,7 @@ $html = new blakepro\Template\Html();
 
 ***
 
-### Html Tags
+### Tags
 
  `$html->tag($name, $html, $attr = [], $close_tag = TRUE);`
 
@@ -17,7 +17,7 @@ $html = new blakepro\Template\Html();
 
 ***
 
-### Html Row
+### Row
 
  `$html->row($array);`
 
@@ -31,6 +31,17 @@ $html = new blakepro\Template\Html();
 
 ***
 
+### Meta
+
+ `$html->meta($url, $time = 0);`
+
+##### Example:
+
+`$html->meta($url, $time = 0);`
+
+##### Return:
+
+`<html></html>`
 
 
 ---------------------------
